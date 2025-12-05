@@ -1,6 +1,7 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
 ## Getting Started
+<img width="1024" height="768" alt="serve" src="https://github.com/user-attachments/assets/98579e04-86f6-4262-984b-3ccfebe5b93c" />
 
 First, run the development server:
 
