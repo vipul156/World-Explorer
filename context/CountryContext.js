@@ -28,7 +28,6 @@ const searchCountry = (name) => {
 
 const setContinent = (contient) => { 
     const filteredCountries = data.filter((country) => country.region === contient);
-    console.log(filteredCountries);
     setCountries(filteredCountries);
   }
   
